@@ -1,0 +1,15 @@
+snapshot_time,address,balance_btc,received_btc,spent_btc,transaction_count,status
+2026-10-02 06:01:53 UTC,3FiMKffg2kY2Pi2Kebn2HZqN7m6kEcNUMk,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3FiMKffg2kY2Pi2Kebn2HZqN7m6kEcNUMk
+2026-10-02 06:01:53 UTC,33H837tKPvf2XTi5Hbv5qV6pfZEgMuYvFx,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/33H837tKPvf2XTi5Hbv5qV6pfZEgMuYvFx
+2026-10-02 06:01:53 UTC,3KoX3QysVJEjr6zQh1AJfX36xegxGU6g6j,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3KoX3QysVJEjr6zQh1AJfX36xegxGU6g6j
+2026-10-02 06:01:53 UTC,34uEFuQVuv9B23zfdRvgSzsqxmHoNLbLA8,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/34uEFuQVuv9B23zfdRvgSzsqxmHoNLbLA8
+2026-10-02 06:01:53 UTC,39bV5zxksEJuzrCb9SdLj9rUi7t4CgTdqQ,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/39bV5zxksEJuzrCb9SdLj9rUi7t4CgTdqQ
+2026-10-02 06:01:53 UTC,3C5hwQBkmcBnwFY5ZLcvtaAjGLB5jH9U65,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3C5hwQBkmcBnwFY5ZLcvtaAjGLB5jH9U65
+2026-10-02 06:01:53 UTC,31oxp1TP3yABq3veLKxTnRDJrtvZA62uRx,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/31oxp1TP3yABq3veLKxTnRDJrtvZA62uRx
+2026-10-02 06:01:53 UTC,3Gb93UwEhJicoNTNAgRZawMZETkEtwsK38,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3Gb93UwEhJicoNTNAgRZawMZETkEtwsK38
+2026-10-02 06:01:53 UTC,3EmmvYHY1CSF4R6ijFv3Ba1sGR6jkJCfyp,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3EmmvYHY1CSF4R6ijFv3Ba1sGR6jkJCfyp
+2026-10-02 06:01:53 UTC,3LvEwW6naVQsKeyQDZvupTaLtK1k2yQP7e,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3LvEwW6naVQsKeyQDZvupTaLtK1k2yQP7e
+2026-10-02 06:01:53 UTC,3QBzqd9i5nx8Rn362ekFheMzMTJkz1MSGy,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3QBzqd9i5nx8Rn362ekFheMzMTJkz1MSGy
+2026-10-02 06:01:53 UTC,3Gb36mvhuqGbG7nCoRRhKuiDL4koyMmpax,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3Gb36mvhuqGbG7nCoRRhKuiDL4koyMmpax
+2026-10-02 06:01:53 UTC,3N6iZnVV8XoaE52nc92jvmmscxu2SCoHSb,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3N6iZnVV8XoaE52nc92jvmmscxu2SCoHSb
+2026-10-02 06:01:53 UTC,3FyZ78LrWrVBYhqtP9FAEt6sCNFGArmKpU,,,,,430 Client Error: unknown status for url: https://api.blockchair.com/bitcoin/dashboards/address/3FyZ78LrWrVBYhqtP9FAEt6sCNFGArmKpU

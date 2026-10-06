@@ -1,0 +1,4 @@
+Run Timestamp,Account Type,Account Name,Address,Section,Asset,Balance,Account Value
+2026-09-29 07:32:32 UTC,Master,Master Account,0xd911e53d53b663972254e086450fd6198a25961e,Spot,USDC,55637.92171044,
+2026-09-29 07:32:32 UTC,Master,Master Account,0xd911e53d53b663972254e086450fd6198a25961e,Spot,UETH,36.94144351,
+2026-09-29 07:32:32 UTC,Master,Master Account,0xd911e53d53b663972254e086450fd6198a25961e,Perp Summary,Account Value,,2348769.337082

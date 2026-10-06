@@ -1,0 +1,181 @@
+Run Timestamp,Address,Section,Asset, Balance , Additional Info 
+2026-09-29 08:36:52 UTC,0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf,Spot,HYPE, 0.23 ,
+2026-09-29 08:36:52 UTC,0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf,Spot,MAX," 5,088,116,537.74 ",
+2026-09-29 08:36:52 UTC,0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf,Perp Summary,Account Value," 2,117,005.09 ",
+2026-09-29 08:36:52 UTC,0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf,Staking,Delegated," 500,924.06 ",
+2026-09-29 08:36:52 UTC,0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf,Staking,Undelegated, 631.15 ,
+2026-09-29 08:36:52 UTC,0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x87f9cd15f5050a9283b8896300f7c8cf69ece2cf,Delegation,Validator Stake," 500,924.06 ", Validator=0xb8f45222a3246a2b0104696a1df26842007c5bc5; LockedUntil=1757421640653 
+2026-09-29 08:36:52 UTC,0x80196a7475464e06de641df6c66e6e278cd364d5,Spot,USDC," 27,567.03 ",
+2026-09-29 08:36:52 UTC,0x80196a7475464e06de641df6c66e6e278cd364d5,Spot,HYPE, 6.24 ,
+2026-09-29 08:36:52 UTC,0x80196a7475464e06de641df6c66e6e278cd364d5,Spot,MAX," 55,361,640.68 ",
+2026-09-29 08:36:52 UTC,0x80196a7475464e06de641df6c66e6e278cd364d5,Perp Summary,Account Value," 748,833.12 ",
+2026-09-29 08:36:52 UTC,0x80196a7475464e06de641df6c66e6e278cd364d5,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x80196a7475464e06de641df6c66e6e278cd364d5,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x80196a7475464e06de641df6c66e6e278cd364d5,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xd911e53d53b663972254e086450fd6198a25961e,Spot,USDC," 135,639.16 ",
+2026-09-29 08:36:52 UTC,0xd911e53d53b663972254e086450fd6198a25961e,Spot,UETH, 7.45 ,
+2026-09-29 08:36:52 UTC,0xd911e53d53b663972254e086450fd6198a25961e,Perp Summary,Account Value," 2,352,405.66 ",
+2026-09-29 08:36:52 UTC,0xd911e53d53b663972254e086450fd6198a25961e,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xd911e53d53b663972254e086450fd6198a25961e,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xd911e53d53b663972254e086450fd6198a25961e,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xa33a4a057334c7811ad5f45f3c4f0dfa3d081ff8,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0xa33a4a057334c7811ad5f45f3c4f0dfa3d081ff8,Perp Summary,Account Value," 638,680.48 ",
+2026-09-29 08:36:52 UTC,0xa33a4a057334c7811ad5f45f3c4f0dfa3d081ff8,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xa33a4a057334c7811ad5f45f3c4f0dfa3d081ff8,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xa33a4a057334c7811ad5f45f3c4f0dfa3d081ff8,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x32051a0c36af1449e0eee08146a808115ccc40bb,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x32051a0c36af1449e0eee08146a808115ccc40bb,Perp Summary,Account Value," 1,137,101.67 ",
+2026-09-29 08:36:52 UTC,0x32051a0c36af1449e0eee08146a808115ccc40bb,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x32051a0c36af1449e0eee08146a808115ccc40bb,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x32051a0c36af1449e0eee08146a808115ccc40bb,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x0a06ec6754b628be489b2c40bba20c8580392a7b,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x0a06ec6754b628be489b2c40bba20c8580392a7b,Perp Summary,Account Value," 444,090.98 ",
+2026-09-29 08:36:52 UTC,0x0a06ec6754b628be489b2c40bba20c8580392a7b,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x0a06ec6754b628be489b2c40bba20c8580392a7b,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x0a06ec6754b628be489b2c40bba20c8580392a7b,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x4f235c15474f984504b0f188755021ae45c2fa65,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x4f235c15474f984504b0f188755021ae45c2fa65,Perp Summary,Account Value," 248,777.94 ",
+2026-09-29 08:36:52 UTC,0x4f235c15474f984504b0f188755021ae45c2fa65,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x4f235c15474f984504b0f188755021ae45c2fa65,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x4f235c15474f984504b0f188755021ae45c2fa65,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xf8cb65125d9f17b6b12b6d5bf992eefb45180c0b,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0xf8cb65125d9f17b6b12b6d5bf992eefb45180c0b,Perp Summary,Account Value," 107,343.24 ",
+2026-09-29 08:36:52 UTC,0xf8cb65125d9f17b6b12b6d5bf992eefb45180c0b,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xf8cb65125d9f17b6b12b6d5bf992eefb45180c0b,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xf8cb65125d9f17b6b12b6d5bf992eefb45180c0b,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xe9d199fd55a2560e3193f330e017192316ecd2d3,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0xe9d199fd55a2560e3193f330e017192316ecd2d3,Perp Summary,Account Value," 558,817.45 ",
+2026-09-29 08:36:52 UTC,0xe9d199fd55a2560e3193f330e017192316ecd2d3,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xe9d199fd55a2560e3193f330e017192316ecd2d3,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xe9d199fd55a2560e3193f330e017192316ecd2d3,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x4537e1a5b7bcadd39f6d6211cb757ce431798732,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x4537e1a5b7bcadd39f6d6211cb757ce431798732,Perp Summary,Account Value," 931,519.06 ",
+2026-09-29 08:36:52 UTC,0x4537e1a5b7bcadd39f6d6211cb757ce431798732,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x4537e1a5b7bcadd39f6d6211cb757ce431798732,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x4537e1a5b7bcadd39f6d6211cb757ce431798732,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xbdb525a0755b92f2a546e5caf62ff60a8e770163,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0xbdb525a0755b92f2a546e5caf62ff60a8e770163,Perp Summary,Account Value," 93,063.42 ",
+2026-09-29 08:36:52 UTC,0xbdb525a0755b92f2a546e5caf62ff60a8e770163,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xbdb525a0755b92f2a546e5caf62ff60a8e770163,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xbdb525a0755b92f2a546e5caf62ff60a8e770163,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x881cd92459f09622680e711458b22c5335fba65b,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x881cd92459f09622680e711458b22c5335fba65b,Spot,USDT0, -   ,
+2026-09-29 08:36:52 UTC,0x881cd92459f09622680e711458b22c5335fba65b,Perp Summary,Account Value," 320,364.99 ",
+2026-09-29 08:36:52 UTC,0x881cd92459f09622680e711458b22c5335fba65b,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x881cd92459f09622680e711458b22c5335fba65b,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x881cd92459f09622680e711458b22c5335fba65b,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x7d0c59691fec7f3fea385cdc3126c37a41d91b28,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x7d0c59691fec7f3fea385cdc3126c37a41d91b28,Perp Summary,Account Value," 5,647,732.75 ",
+2026-09-29 08:36:52 UTC,0x7d0c59691fec7f3fea385cdc3126c37a41d91b28,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x7d0c59691fec7f3fea385cdc3126c37a41d91b28,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x7d0c59691fec7f3fea385cdc3126c37a41d91b28,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xbb475febf78b528f4f0d4ae1a12541406565199c,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0xbb475febf78b528f4f0d4ae1a12541406565199c,Perp Summary,Account Value, -   ,
+2026-09-29 08:36:52 UTC,0xbb475febf78b528f4f0d4ae1a12541406565199c,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xbb475febf78b528f4f0d4ae1a12541406565199c,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xbb475febf78b528f4f0d4ae1a12541406565199c,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x72cb918356c4f6d3f1b2e532928110ba6995f139,Spot,USDC," 34,325.37 ",
+2026-09-29 08:36:52 UTC,0x72cb918356c4f6d3f1b2e532928110ba6995f139,Spot,USOL, 563.28 ,
+2026-09-29 08:36:52 UTC,0x72cb918356c4f6d3f1b2e532928110ba6995f139,Perp Summary,Account Value," 476,674.03 ",
+2026-09-29 08:36:52 UTC,0x72cb918356c4f6d3f1b2e532928110ba6995f139,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x72cb918356c4f6d3f1b2e532928110ba6995f139,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x72cb918356c4f6d3f1b2e532928110ba6995f139,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235,Spot,USDC," 100,793.96 ",
+2026-09-29 08:36:52 UTC,0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235,Spot,UBTC, 0.00 ,
+2026-09-29 08:36:52 UTC,0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235,Spot,USDT0, 0.49 ,
+2026-09-29 08:36:52 UTC,0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235,Perp Summary,Account Value," 3,426,796.60 ",
+2026-09-29 08:36:52 UTC,0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x7ca165f354e3260e2f8d5a7508cc9dd2fa009235,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x25082ee392a931861d6d1833d39f2bbfda4d476f,Perp Summary,Account Value," 18,208.45 ",
+2026-09-29 08:36:52 UTC,0x25082ee392a931861d6d1833d39f2bbfda4d476f,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x25082ee392a931861d6d1833d39f2bbfda4d476f,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x25082ee392a931861d6d1833d39f2bbfda4d476f,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x0fd468a73084daa6ea77a9261e40fdec3e67e0c7,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x0fd468a73084daa6ea77a9261e40fdec3e67e0c7,Perp Summary,Account Value," 1,885,646.04 ",
+2026-09-29 08:36:52 UTC,0x0fd468a73084daa6ea77a9261e40fdec3e67e0c7,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x0fd468a73084daa6ea77a9261e40fdec3e67e0c7,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x0fd468a73084daa6ea77a9261e40fdec3e67e0c7,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x3ff54fd26855db3758d0b5ae7aed47440c47f705,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x3ff54fd26855db3758d0b5ae7aed47440c47f705,Perp Summary,Account Value," 1,502,287.56 ",
+2026-09-29 08:36:52 UTC,0x3ff54fd26855db3758d0b5ae7aed47440c47f705,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x3ff54fd26855db3758d0b5ae7aed47440c47f705,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x3ff54fd26855db3758d0b5ae7aed47440c47f705,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xb8eb97eaed8367079894d2f1bed69bd220ec1dd5,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0xb8eb97eaed8367079894d2f1bed69bd220ec1dd5,Perp Summary,Account Value," 2,301,121.87 ",
+2026-09-29 08:36:52 UTC,0xb8eb97eaed8367079894d2f1bed69bd220ec1dd5,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xb8eb97eaed8367079894d2f1bed69bd220ec1dd5,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xb8eb97eaed8367079894d2f1bed69bd220ec1dd5,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x09bc1cf4d9f0b59e1425a8fde4d4b1f7d3c9410d,Spot,USDC, 527.44 ,
+2026-09-29 08:36:52 UTC,0x09bc1cf4d9f0b59e1425a8fde4d4b1f7d3c9410d,Spot,UBTC, 0.00 ,
+2026-09-29 08:36:52 UTC,0x09bc1cf4d9f0b59e1425a8fde4d4b1f7d3c9410d,Perp Summary,Account Value," 5,617,156.41 ",
+2026-09-29 08:36:52 UTC,0x09bc1cf4d9f0b59e1425a8fde4d4b1f7d3c9410d,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x09bc1cf4d9f0b59e1425a8fde4d4b1f7d3c9410d,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x09bc1cf4d9f0b59e1425a8fde4d4b1f7d3c9410d,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x783d13f7d762775fea1de86e3382064ef75f0bfe,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x783d13f7d762775fea1de86e3382064ef75f0bfe,Spot,USDH, -   ,
+2026-09-29 08:36:52 UTC,0x783d13f7d762775fea1de86e3382064ef75f0bfe,Perp Summary,Account Value, 0.07 ,
+2026-09-29 08:36:52 UTC,0x783d13f7d762775fea1de86e3382064ef75f0bfe,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x783d13f7d762775fea1de86e3382064ef75f0bfe,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x783d13f7d762775fea1de86e3382064ef75f0bfe,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xebcfa0e05df4c406f4a166b1318581134a8537c0,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0xebcfa0e05df4c406f4a166b1318581134a8537c0,Perp Summary,Account Value," 94,440.61 ",
+2026-09-29 08:36:52 UTC,0xebcfa0e05df4c406f4a166b1318581134a8537c0,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xebcfa0e05df4c406f4a166b1318581134a8537c0,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xebcfa0e05df4c406f4a166b1318581134a8537c0,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x38f96bba487a628d2a84afc3fe5c7d77eb07cb04,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x38f96bba487a628d2a84afc3fe5c7d77eb07cb04,Spot,USDH, -   ,
+2026-09-29 08:36:52 UTC,0x38f96bba487a628d2a84afc3fe5c7d77eb07cb04,Perp Summary,Account Value," 945,915.45 ",
+2026-09-29 08:36:52 UTC,0x38f96bba487a628d2a84afc3fe5c7d77eb07cb04,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x38f96bba487a628d2a84afc3fe5c7d77eb07cb04,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x38f96bba487a628d2a84afc3fe5c7d77eb07cb04,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x44871d62caaeb8b91777be8aae0e23ee68b4c92d,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x44871d62caaeb8b91777be8aae0e23ee68b4c92d,Perp Summary,Account Value," 8,385,186.57 ",
+2026-09-29 08:36:52 UTC,0x44871d62caaeb8b91777be8aae0e23ee68b4c92d,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x44871d62caaeb8b91777be8aae0e23ee68b4c92d,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x44871d62caaeb8b91777be8aae0e23ee68b4c92d,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xadc9cf23f55c6221a05a8150e5768d7c3289562f,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0xadc9cf23f55c6221a05a8150e5768d7c3289562f,Perp Summary,Account Value," 185,988.10 ",
+2026-09-29 08:36:52 UTC,0xadc9cf23f55c6221a05a8150e5768d7c3289562f,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xadc9cf23f55c6221a05a8150e5768d7c3289562f,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xadc9cf23f55c6221a05a8150e5768d7c3289562f,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x335f45392f8d87745aaae68f5c192849afd9b60e,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x335f45392f8d87745aaae68f5c192849afd9b60e,Perp Summary,Account Value," 196,128.52 ",
+2026-09-29 08:36:52 UTC,0x335f45392f8d87745aaae68f5c192849afd9b60e,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x335f45392f8d87745aaae68f5c192849afd9b60e,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x335f45392f8d87745aaae68f5c192849afd9b60e,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x7a5a42bd6b1fd13368732be8a7b63e06064e0394,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x7a5a42bd6b1fd13368732be8a7b63e06064e0394,Perp Summary,Account Value," 2,294,833.80 ",
+2026-09-29 08:36:52 UTC,0x7a5a42bd6b1fd13368732be8a7b63e06064e0394,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x7a5a42bd6b1fd13368732be8a7b63e06064e0394,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x7a5a42bd6b1fd13368732be8a7b63e06064e0394,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x8372aa26b7130d1b8a4ad205c1f2ec9a97ab2477,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x8372aa26b7130d1b8a4ad205c1f2ec9a97ab2477,Perp Summary,Account Value," 25,274.12 ",
+2026-09-29 08:36:52 UTC,0x8372aa26b7130d1b8a4ad205c1f2ec9a97ab2477,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x8372aa26b7130d1b8a4ad205c1f2ec9a97ab2477,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x8372aa26b7130d1b8a4ad205c1f2ec9a97ab2477,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x0d07f49c74cef05fa159e7263abdd7e5c28f4b57,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x0d07f49c74cef05fa159e7263abdd7e5c28f4b57,Perp Summary,Account Value," 4,138.02 ",
+2026-09-29 08:36:52 UTC,0x0d07f49c74cef05fa159e7263abdd7e5c28f4b57,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x0d07f49c74cef05fa159e7263abdd7e5c28f4b57,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x0d07f49c74cef05fa159e7263abdd7e5c28f4b57,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x4129c62faf652fea61375dcd9ca8ce24b2bb8b95,Perp Summary,Account Value," 75,380.06 ",
+2026-09-29 08:36:52 UTC,0x4129c62faf652fea61375dcd9ca8ce24b2bb8b95,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x4129c62faf652fea61375dcd9ca8ce24b2bb8b95,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x4129c62faf652fea61375dcd9ca8ce24b2bb8b95,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x9e74a6a1df3c2545ec4e8e54a1502967c7ad15e1,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0x9e74a6a1df3c2545ec4e8e54a1502967c7ad15e1,Perp Summary,Account Value," 17,795.13 ",
+2026-09-29 08:36:52 UTC,0x9e74a6a1df3c2545ec4e8e54a1502967c7ad15e1,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x9e74a6a1df3c2545ec4e8e54a1502967c7ad15e1,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x9e74a6a1df3c2545ec4e8e54a1502967c7ad15e1,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0x9845bb0f678b27e67d3ba872cab4414ce7700245,Perp Summary,Account Value, 43.36 ,
+2026-09-29 08:36:52 UTC,0x9845bb0f678b27e67d3ba872cab4414ce7700245,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0x9845bb0f678b27e67d3ba872cab4414ce7700245,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0x9845bb0f678b27e67d3ba872cab4414ce7700245,Staking,Pending Withdrawal, -   , Pending Requests=0 
+2026-09-29 08:36:52 UTC,0xce397f90242c35486cf7f161e7a38e3321feb74f,Spot,USDC, -   ,
+2026-09-29 08:36:52 UTC,0xce397f90242c35486cf7f161e7a38e3321feb74f,Perp Summary,Account Value," 8,490.32 ",
+2026-09-29 08:36:52 UTC,0xce397f90242c35486cf7f161e7a38e3321feb74f,Staking,Delegated, -   ,
+2026-09-29 08:36:52 UTC,0xce397f90242c35486cf7f161e7a38e3321feb74f,Staking,Undelegated, -   ,
+2026-09-29 08:36:52 UTC,0xce397f90242c35486cf7f161e7a38e3321feb74f,Staking,Pending Withdrawal, -   , Pending Requests=0 

@@ -1,0 +1,15 @@
+snapshot_time,address, balance_btc , total_received_btc , total_sent_btc , transaction_count ,status
+2026-10-02 05:57:15 UTC,3FiMKffg2kY2Pi2Kebn2HZqN7m6kEcNUMk," 1,475.50 "," 21,134.42 "," 19,658.92 ", 246.00 ,Success
+2026-10-02 05:57:15 UTC,33H837tKPvf2XTi5Hbv5qV6pfZEgMuYvFx, 6.49 , 26.96 , 20.47 , 3.00 ,Success
+2026-10-02 05:57:15 UTC,3KoX3QysVJEjr6zQh1AJfX36xegxGU6g6j, 0.00 , 65.66 , 65.66 , 3.00 ,Success
+2026-10-02 05:57:15 UTC,34uEFuQVuv9B23zfdRvgSzsqxmHoNLbLA8, 23.00 , 23.00 , -   , 2.00 ,Success
+2026-10-02 05:57:15 UTC,39bV5zxksEJuzrCb9SdLj9rUi7t4CgTdqQ, 15.66 , 15.66 , -   , 2.00 ,Success
+2026-10-02 05:57:15 UTC,3C5hwQBkmcBnwFY5ZLcvtaAjGLB5jH9U65, 0.00 , 0.00 , -   , 1.00 ,Success
+2026-10-02 05:57:15 UTC,31oxp1TP3yABq3veLKxTnRDJrtvZA62uRx, 1.60 , 1.60 , -   , 1.00 ,Success
+2026-10-02 05:57:15 UTC,3Gb93UwEhJicoNTNAgRZawMZETkEtwsK38, -   , 0.47 , 0.47 , 2.00 ,Success
+2026-10-02 05:57:15 UTC,3EmmvYHY1CSF4R6ijFv3Ba1sGR6jkJCfyp, 1.29 , 1.29 , -   , 1.00 ,Success
+2026-10-02 05:57:15 UTC,3LvEwW6naVQsKeyQDZvupTaLtK1k2yQP7e, 2.81 , 2.81 , -   , 1.00 ,Success
+2026-10-02 05:57:15 UTC,3QBzqd9i5nx8Rn362ekFheMzMTJkz1MSGy, 5.06 , 5.06 , -   , 2.00 ,Success
+2026-10-02 05:57:15 UTC,3Gb36mvhuqGbG7nCoRRhKuiDL4koyMmpax, 3.47 , 3.47 , -   , 2.00 ,Success
+2026-10-02 05:57:15 UTC,3N6iZnVV8XoaE52nc92jvmmscxu2SCoHSb, 0.01 , 0.01 , -   , 1.00 ,Success
+2026-10-02 05:57:15 UTC,3FyZ78LrWrVBYhqtP9FAEt6sCNFGArmKpU, 0.00 , 0.00 , -   , 2.00 ,Success
