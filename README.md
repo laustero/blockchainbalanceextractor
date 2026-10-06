@@ -17,17 +17,6 @@ The tools in this repository are designed to:
 - Provide an independent and reproducible source of blockchain evidence.
 - Support audit, forensic, compliance, and due diligence engagements.
 
-## Use Cases
-
-- Financial Due Diligence (FDD)
-- Asset Verification
-- Proof of Funds Procedures
-- Blockchain Investigations
-- Crypto Asset Reconciliations
-- Wallet Ownership Analysis
-- Transaction Tracing
-- Forensic and Compliance Reviews
-
 ## Repository Structure
 
 Each blockchain or data source is maintained in a dedicated folder and may contain:
